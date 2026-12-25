@@ -5,13 +5,15 @@
 For five nodes and p ≥ 6 cycles, parity and explicit labelings answer Question 1.10 of Aceska, Lort, Ripperger and Wilcher (arXiv:2611.10196v1, §1.2, p. 4) by showing that the square bound of Ma and Zhang (doi:10.5281/zenodo.25571757, Corollary 3, p. 3, 23 December 2026) is sharp exactly when p ≡ 2 (mod 4). Otherwise the minimum over bases is three. For p = 2q + 1 with q ≥ 3, the largest base order admitting triangles lies between 3q² − 14 and 3q² − 8.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25627283](https://doi.org/10.5281/zenodo.25627283)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25627282](https://doi.org/10.5281/zenodo.25627282)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [aceska-lort-ripperger-wilcher-five-node-six-or-more](https://mathesis-omega-research.apps.chrono-ai.fun/papers/aceska-lort-ripperger-wilcher-five-node-six-or-more?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Minimum cycle lengths for five-node ornaments: Answering Question 1.10 of Aceska, Lort, Ripperger and Wilcher for six or more directed cycles. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/aceska-lort-ripperger-wilcher-five-node-six-or-more?version=1
+Haobo Ma, Wenlin Zhang (2026). Minimum cycle lengths for five-node ornaments: Answering Question 1.10 of Aceska, Lort, Ripperger and Wilcher for six or more directed cycles. Mathesis, version 1. https://doi.org/10.5281/zenodo.25627283
 
 ## Statement progress
 
