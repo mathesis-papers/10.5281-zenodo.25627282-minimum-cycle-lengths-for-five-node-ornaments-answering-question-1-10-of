@@ -1,0 +1,321 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Minimum cycle lengths for five-node ornaments: Answering Question 1.10 of Aceska, Lort, Ripperger and Wilcher for six or more directed cycles},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Question 1.10 of Aceska, Lort, Ripperger and Wilcher; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Minimum cycle lengths for five-node ornaments\\
+\large Answering Question 1.10 of Aceska, Lort, Ripperger and Wilcher\\
+for six or more directed cycles}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{25 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For five nodes and $p\ge6$ cycles, parity and explicit labelings answer
+Question~1.10 of Aceska, Lort, Ripperger and Wilcher
+(arXiv:2611.10196v1, \S1.2, p.~4) by showing that the square bound of
+Ma and Zhang \cite[Corollary~3, p.~3]{square} (23 December 2026) is sharp
+exactly when $p\equiv2\pmod4$. Otherwise the minimum over bases is three. For $p=2q+1$ with
+$q\ge3$, the largest base order admitting triangles lies between
+$3q^2-14$ and $3q^2-8$.
+\end{abstract}
+
+\section{The minimum over labeled bases}
+In \cite[Question~1.10, p.~4]{question}, Aceska, Lort, Ripperger and Wilcher ask
+``Given positive integers $p$ and $s$, what is the minimal value of $L$
+such that $p\overrightarrow{C_L}$ is an $s$-node ornament?''
+For $s=5$ and $p\ge6$ we determine the minimum over bases.
+Ma and Zhang \cite[Corollary~3, p.~3]{square} give squares at the first
+$s$ labels whenever $s\le\min\{n,p\}$, where $n$ is the base order.
+We prove the matching lower bound for $p\equiv2\pmod4$ and construct
+triangles in all other cases. The earlier four-cycle construction of
+Aceska, Lort and Ripperger \cite[Theorem~2.1 and Table~1, pp.~6--7]{orn}
+starts at length seven for five nodes.
+
+Here $p\overrightarrow{C_L}$ denotes $p$ disjoint directed cycles of length
+$L\ge3$. A difference distance magic (DDM) labeling of a finite simple
+oriented graph assigns $1,\ldots,n$ bijectively so that each vertex has
+weight zero. Weight is the sum of incoming neighbors' labels minus the
+sum of outgoing neighbors' labels \cite{alt}. We allow isolated vertices as in \cite[p.~2]{question}.
+An $s$-node ornament \cite[\S1.2, p.~4]{orn} uses the next consecutive
+labels and joins this labeled base by the unshifted weighted sum.
+Exactly $s$ base vertices meet joining arcs and all weights again vanish
+\cite[Definitions~1.4--1.5, p.~2]{question}.
+\begin{theorem}\label{thm:main}
+For each integer $p\ge6$, the least length $L\ge3$ for which $p$ disjoint
+directed $L$-cycles form a five-node ornament on some DDM-labeled base is
+\[
+ L=\begin{cases}4 & p\equiv2\pmod4,\\3 & \text{otherwise}.\end{cases}
+\]
+At this length the cycles can attach at labels $1,2,3,4,5$ on every
+DDM-labeled base of order $n$ in the indicated range.
+\[
+\begin{array}{c|ccc}
+p\bmod 4 & 0,2 & 3 & 1\\ \hline
+n & \ge 5 & 7 & 6
+\end{array}
+\]
+\end{theorem}
+
+\newpage
+\section{Balance and parity}
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Use the labels $n+1,\ldots,n+pL$ once each. At cycle label $x$ write $w(x)$ for the predecessor's
+label minus the successor's. These neighbors are distinct, so $w(x)\ne0$.
+By the unshifted weighted sum of Aceska et al.\
+\cite[Definition~5.2 and Theorem~5.3, p.~15]{sum}, also given in
+\cite[Definition~1.4 and Theorem~1.7]{question}, we require $|w(x)|\le n$.
+For $w(x)=i>0$ draw an arc from $x$ to base label $i$.
+For $w(x)=-i<0$ draw the reverse arc from $i$ to $x$.
+This cancels the weight at $x$. The change at base label $i$ is
+\[
+ D_i=\sum_{w(x)=i}x-\sum_{w(x)=-i}x .
+\]
+Thus the necessary and sufficient conditions are that the magnitudes
+lie in $1,\ldots,n$, that exactly five occur, and that every $D_i$ vanish.
+
+We use the parity argument of Ma and Zhang
+\cite[proof of Theorem~1, p.~3]{two}, also used for two cycles
+in \cite[proof of Theorem~1, p.~2]{four}.
+Summing the balance equations shows that the positive and negative
+weight classes have equal total label sums. The sum of all cycle labels
+is therefore even. A string of $4k+2$ consecutive integers has odd sum,
+since its $2k+1$ adjacent pairs each have odd sum.
+If $p\equiv2\pmod4$, then $3p\equiv2\pmod4$, excluding triangles on
+every base. Thus the square bound of Ma and Zhang
+\cite[Corollary~3, p.~3]{square} is sharp here, taking $s=5$ and $n\ge5$.
+We include a direct check of that bound alongside the triangle constructions.
+
+\medskip
+\noindent\textbf{Four initial labelings.}
+Each tuple below is one cycle, directed from left to right and back to the start.
+For a block of $m$ entries add $t$ to each entry to get the labels
+$t,\ldots,t+m-1$. Start with $t=n+1$. The subscript counts cycles.
+\begin{gather*}
+S_6:\quad (0,1,5,6),\ (3,8,7,12),\ (10,14,13,17),\\
+\qquad (2,9,4,11),\ (15,18,16,19),\ (20,22,21,23).
+\end{gather*}
+\begin{gather*}
+A_7:\quad (0,1,2),\ (3,4,7),\ (5,9,10),\ (6,11,8),\\
+\qquad (12,16,13),\ (14,19,18),\ (15,17,20).
+\end{gather*}
+\begin{gather*}
+B_8:\quad (0,1,3),\ (2,5,4),\ (6,9,7),\ (8,10,11),\\
+\qquad (12,13,17),\ (14,19,15),\ (16,21,20),\ (18,22,23).
+\end{gather*}
+\begin{gather*}
+C_9:\quad (0,1,3),\ (2,5,7),\ (4,9,6),\ (8,12,13),\ (10,15,11),\\
+\qquad (14,18,17),\ (16,19,20),\ (21,24,25),\ (22,26,23).
+\end{gather*}
+For example, in $A_7$ the offsets of weight $+1$ are
+$0,2,5,7$ and those of weight $-1$ are
+$14,16$.
+Hence $D_1=4t+14-(2t+30)=2(t-8)$.
+More generally, the coefficient of $t$ is the difference of the two counts
+and the constant term is the difference of their offset sums.
+
+\newpage
+Each list uses every offset from zero to its largest exactly once.
+Subtracting successor from predecessor gives magnitudes $1$ through $5$
+in each list and the following changes at the base.
+\[
+\begin{array}{c|ccccc}
+ & D_1&D_2&D_3&D_4&D_5\\ \hline
+S_6 &0&0&0&0&0\\
+A_7 &2(t-8)&8-t&0&0&0\\
+B_8 &0&0&0&0&0\\
+C_9 &t-7&t-7&7-t&0&0
+\end{array}
+\]
+Thus $S_6,B_8$ work for every $n\ge5$, and $A_7,C_9$ work at
+$n=7,6$, respectively. This distinction matters for the transfer to larger
+bases discussed after Definition~1.5 in \cite[p.~3]{question}.
+Ma and Zhang \cite[Corollary~5, p.~4]{two} give the criterion for a
+positive shift. The same calculation works in either direction.
+For a balanced list, adding a nonzero integer $u$ to every cycle label
+preserves the weights and adds $u$ times the slope to each $D_i$.
+Hence on a DDM-labeled base of
+order $n+u$ containing all five magnitudes, the translated list works
+exactly when the two sign counts agree at every magnitude.
+
+\medskip
+\noindent\textbf{Extension.}
+Use either of the following blocks, starting $t$ at the next unused label.
+\begin{gather*}
+T_4:\quad (0,1,3),\ (2,5,4),\ (6,9,7),\ (8,10,11).
+\end{gather*}
+\begin{gather*}
+Q_1:\quad (0,2,1,3).
+\end{gather*}
+In $T_4$ the positive and negative offset sets at magnitudes $1,2,3$
+are respectively
+$\{3,8\},\{2,9\}$, $\{0,11\},\{5,6\}$ and $\{4,7\},\{1,10\}$
+in that order. Each pair has equal size and sum. For comparison,
+the four triangles in \cite[Figure~4, p.~8]{question} use magnitudes
+$1,3,4$.
+In $Q_1$ only magnitude one occurs, with sets $\{0,3\}$ and $\{1,2\}$
+as in \cite[Table~3, $j=1$, p.~11]{question}. Both blocks preserve balance
+at every shift and add no new magnitude.
+
+For any $p\ge6$ we can append $p-6$ copies of $Q_1$ to $S_6$.
+This directly verifies \cite[Corollary~3, p.~3]{square} for five nodes,
+$p\ge6$ and $n\ge5$.
+For triangles when $p\not\equiv2\pmod4$, take $r\in\{7,8,9\}$ congruent to $p$ modulo four. Then $p\ge r$
+and we append $(p-r)/4$ copies of $T_4$ to the corresponding triangle list.
+The base can always be the edgeless graph of the indicated order with its
+consecutive labeling. This proves attainment and minimality.
+\end{proof}
+
+\section{What changes on a fixed base?}
+The list $A_7$ works at order seven. At order eight even a different
+labeling of seven triangles would have to split $9+\cdots+29=399$ equally.
+For odd $p=2q+1$, Ma and Zhang \cite[Proposition~2 and Corollary~3, pp.~2--3]{two}
+give the largest order $3q^2-2$ for two nodes when $q\ge2$.
+With five nodes, the extra balance equations reduce this maximum.
+
+\begin{corollary}\label{cor:fixed}
+Let $q\ge3$ be an integer and $p=2q+1$. On a DDM-labeled base of order
+$n\ge5$, the least common length $L\ge3$ of $p$ disjoint directed cycles
+forming an unshifted five-node ornament is four if
+\[
+ n>3q^2-8\qquad\text{or}\qquad n\not\equiv q\pmod 2.
+\]
+At $n=3q^2-14$ every such base admits triangles at labels $1,2,3,5,8$.
+\end{corollary}
+\newpage
+\begin{proof}
+Ma and Zhang \cite[Corollary~3, p.~3]{square} supply squares since
+$5\le\min\{n,p\}$. Suppose triangles work.
+Their $6q+3$ labels sum to $(6q+3)(n+3q+2)$, so balance requires
+$n\equiv q\pmod2$.
+
+For each magnitude $i$ let $d_i$ be the number of weights $+i$ minus
+the number of weights $-i$. Each label occurs once as a predecessor and
+once as a successor, so $\sum_i i d_i=0$. The integer $D=\sum_i|d_i|$
+is odd since there are $6q+3$ vertices. The weighted identity excludes
+$D=1$, so $D\ge3$.
+
+At each magnitude put the more numerous sign class on the left and the
+other on the right, breaking ties arbitrarily. The two sides have equal
+label sums and sizes $k+D$ and $k$, where $2k+D=6q+3$.
+We refine the comparison of extreme sums in \cite[Proposition~2, p.~2]{two}
+by discarding the tied groups. Write $h$ for the number of labels discarded on each
+side. The remaining sums still agree. Comparing the smallest possible
+left sum with the largest possible right sum gives
+\[
+ 0\ge \sum_{j=1}^{k+D-h}(n+j)-\sum_{j=1}^{k-h}(n+2k+D+1-j)
+    = Dn+\frac{D(D+1)}2-k^2+h^2. \tag{1}
+\]
+Indeed, removing the last $h$ terms from each full sum deletes two
+adjacent intervals of length $h$, with the right interval higher by $h$.
+
+If $D\ge5$, then $k\le3q-1$, so
+$n\le (3q-1)^2/5-3<3q^2-8$ for $q\ge3$.
+If $D=3$, at most three of the five $d_i$ are nonzero. As in the proof of
+\cite[Lemma~2.2, p.~10]{orn}, each tied group needs at least two labels
+of each sign, since distinct single labels cannot balance. Hence $h\ge4$. Now $k=3q$, and (1) gives
+$3n\le9q^2-6-16$. Integrality gives $n\le3q^2-8$.
+
+\medskip
+\noindent\textbf{Attainment near the bound.}
+Set $n=3q^2-14\ge13$. Split the $6q+3$ consecutive labels into three
+intervals of lengths $3(q-1),12,3(q-2)$ in increasing order.
+In the first and last intervals use consecutive triples, directed in
+increasing order in the first and decreasing order in the last.
+As in \cite[\S2, p.~2]{two}, a triple with midpoint $x$ contributes
+$(2x,-x)$ to $(D_1,D_2)$ in increasing order and the negative in
+decreasing order. The two intervals have equal sums by the identity
+in (1) with $D=3$, $k=3q$ and $h=6$, since
+$3n+6-9q^2+36=0$. Each triple sums to three times its midpoint,
+so these contributions cancel.
+
+Add $b=n+3(q-1)$ to the four triples
+\[
+ (1,6,9),\quad (10,5,2),\quad (11,8,3),\quad (4,7,12).
+\]
+They fill the middle interval. The weights on the first triple are
+$(3,-8,5)$. The remaining weight triples are $(-3,8,-5)$,
+$(-5,8,-3)$ and $(5,-8,3)$. At magnitudes $3,5,8$ each sign thus occurs
+twice with offset sum $13$. This supplies three more nodes and
+completes the construction.
+\end{proof}
+
+For $q\ge3$ let $N(q)$ be the largest order of a DDM-labeled base
+admitting an unshifted five-node ornament of $2q+1$ triangles.
+The construction gives a lower bound and the parity restriction
+leaves just four candidates,
+\[
+  N(q)\in\{3q^2-14,\ 3q^2-12,\ 3q^2-10,\ 3q^2-8\}.
+\]
+For example, seven triangles work at order $13$ and cannot work above
+order $19$. Which of the four values gives $N(q)$ in general?
+\newpage
+\begingroup\raggedright
+\section*{Verification}
+The Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/debc326c242aa62bae897406b32d3ab8226d84a0/D5/S3/Combinatorics/EdgeLabeling/DDMOGFiveNodeFamilies.lean}{\texttt{fiveNode\_minimum\_lengths\_ge\_six}}
+proves the minimum and base-order guarantees of Theorem~\ref{thm:main}.
+Its proof uses \texttt{fiveNode\_magnitudes} for support
+$\{1,2,3,4,5\}$. The lemmas \texttt{triangleFour\_valid} and
+\texttt{quadrilateralOne\_valid} in
+\href{https://github.com/the-omega-institute/trureturing/blob/debc326c242aa62bae897406b32d3ab8226d84a0/D5/S3/Combinatorics/EdgeLabeling/DDMOGThreeNodeOrnaments/OrnamentBlocks.lean}{\texttt{OrnamentBlocks.lean}}
+give balance and support for the two extension blocks at every shift.
+For the square check, the first list and the one-square block
+give the same attachment labels for every $p\ge6$ and $n\ge5$ by the written
+extension argument.
+
+The accompanying integer calculation checks the six lists in \S2 and the
+middle block in \S3. For $3\le q\le100$ it also checks the complete
+labeling at order $3q^2-14$.
+The translation criterion and Corollary~\ref{cor:fixed} have written proofs.\par
+\endgroup
+
+\begingroup\small
+\begin{thebibliography}{9}
+\bibitem{question} R. Aceska, M. Lort, A. Ripperger and Z. Wilcher,
+\emph{Questions of minimality for DDMOGs and cycle ornaments} (2026).
+\href{https://arxiv.org/abs/2611.10196v1}{arXiv:2611.10196v1}.
+\bibitem{orn} R. Aceska, M. Lort and A. Ripperger,
+\emph{Ornaments and Difference Distance Magic Oriented Graphs} (2026).
+\href{https://arxiv.org/abs/2606.16001v3}{arXiv:2606.16001v3}.
+\bibitem{sum} R. Aceska, N. Arcila-Maya, J. Carlson, A. Marr, M. Parnes,
+K. Ryan, H. Schuerger and J. F. Vasquez,
+\emph{New Results on Difference Distance Magic Labelings} (2026).
+\href{https://arxiv.org/abs/2601.20492v1}{arXiv:2601.20492v1}.
+\bibitem{alt} K. Altman, L. Calzado, B. Freyberg, P. Kov\'a\v r, E. Lewis,
+A. Marr, L. Ross and R. Via, \emph{Difference distance magic oriented graphs},
+Res. Math. Sci. \textbf{11}, 67 (2024).
+\href{https://doi.org/10.1007/s40687-024-00482-7}{doi:10.1007/s40687-024-00482-7}.
+\bibitem{square} H. Ma and W. Zhang,
+\emph{Extending the cycle ornament minima of Aceska, Lort, Ripperger and Wilcher},
+version 2, Zenodo (23 December 2026).
+\href{https://doi.org/10.5281/zenodo.25571757}{doi:10.5281/zenodo.25571757}.
+\bibitem{two} H. Ma and W. Zhang,
+\emph{Minimum lengths for two-node ornaments answering a question of Aceska, Lort, Ripperger and Wilcher},
+Zenodo (21 December 2026).
+\href{https://doi.org/10.5281/zenodo.25502227}{doi:10.5281/zenodo.25502227}.
+\bibitem{four} H. Ma and W. Zhang,
+\emph{Feasible lengths for the two-cycle, four-node ornament problem of Aceska, Lort, Ripperger and Wilcher},
+version 2, Zenodo (21 December 2026).
+\href{https://doi.org/10.5281/zenodo.25503262}{doi:10.5281/zenodo.25503262}.
+\end{thebibliography}
+\endgroup
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

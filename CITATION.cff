@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Minimum cycle lengths for five-node ornaments: Answering Question 1.10 of Aceska, Lort, Ripperger and Wilcher for six or more directed cycles"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-25"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/aceska-lort-ripperger-wilcher-five-node-six-or-more?version=1"
+license: "CC-BY-4.0"

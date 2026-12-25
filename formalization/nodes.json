@@ -1,0 +1,78 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:aceska-lort-ripperger-wilcher-five-node-six-or-more:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "debc326c242aa62bae897406b32d3ab8226d84a0",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/debc326c242aa62bae897406b32d3ab8226d84a0/D5/S3/Combinatorics/EdgeLabeling/DDMOGFiveNodeFamilies.lean"
+      },
+      "lineage": "collected:aceska-lort-ripperger-wilcher-five-node-six-or-more:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "aceska-lort-ripperger-wilcher-five-node-six-or-more",
+      "scope": "in_scope",
+      "statement": "For each integer $p\\ge6$, the least length $L\\ge3$ for which $p$ disjoint\ndirected $L$-cycles form a five-node ornament on some DDM-labeled base is\n\\[\n L=\\begin{cases}4 & p\\equiv2\\pmod4,\\\\3 & \\text{otherwise}.\\end{cases}\n\\]\nAt this length the cycles can attach at labels $1,2,3,4,5$ on every\nDDM-labeled base of order $n$ in the indicated range.\n\\[\n\\begin{array}{c|ccc}\np\\bmod 4 & 0,2 & 3 & 1\\\\ \\hline\nn & \\ge 5 & 7 & 6\n\\end{array}\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Minimum cycle lengths for five-node ornaments: Answering Question 1.10 of Aceska, Lort, Ripperger and Wilcher for six or more directed cycles",
+      "toolchain": null,
+      "version": 1,
+      "work": "aceska-lort-ripperger-wilcher-five-node-six-or-more"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:aceska-lort-ripperger-wilcher-five-node-six-or-more:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "debc326c242aa62bae897406b32d3ab8226d84a0",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/debc326c242aa62bae897406b32d3ab8226d84a0/D5/S3/Combinatorics/EdgeLabeling/DDMOGFiveNodeFamilies.lean"
+      },
+      "lineage": "collected:aceska-lort-ripperger-wilcher-five-node-six-or-more:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "aceska-lort-ripperger-wilcher-five-node-six-or-more",
+      "scope": "in_scope",
+      "statement": "Let $q\\ge3$ be an integer and $p=2q+1$. On a DDM-labeled base of order\n$n\\ge5$, the least common length $L\\ge3$ of $p$ disjoint directed cycles\nforming an unshifted five-node ornament is four if\n\\[\n n>3q^2-8\\qquad\\text{or}\\qquad n\\not\\equiv q\\pmod 2.\n\\]\nAt $n=3q^2-14$ every such base admits triangles at labels $1,2,3,5,8$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Minimum cycle lengths for five-node ornaments: Answering Question 1.10 of Aceska, Lort, Ripperger and Wilcher for six or more directed cycles",
+      "toolchain": null,
+      "version": 1,
+      "work": "aceska-lort-ripperger-wilcher-five-node-six-or-more"
+    }
+  ]
+}
